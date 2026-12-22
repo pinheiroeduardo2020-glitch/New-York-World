@@ -1,0 +1,37 @@
+{
+ "name": "New York World",
+ "short_name": "NY World",
+ "description": "Nova Iorque, 1999: polícia NYPD, bombeiros FDNY, EMS e civil, com multijogador.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "background_color": "#05070d",
+ "theme_color": "#05070d",
+ "lang": "pt-PT",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
