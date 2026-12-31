@@ -17,9 +17,10 @@ Falta o ficheiro `radio/the-mountain-80s.mp3`. Põe lá um MP3 com esse nome exa
 
 Abrir o `index.html` com dois cliques não funciona, porque o browser bloqueia o carregamento da cidade. Abre um terminal nesta pasta, corre `python -m http.server` e vai a `http://localhost:8000`.
 
-## O que não funciona fora do Claude
+## Jogar com amigos
 
-O modo multijogador ("Amigos").
+Menu Servidores: escrevam todos o mesmo nome. A ligação é feita pelo Firebase (ficheiro `lib/fbshim.js`).
+
 
 ---
 Usa [three.js](https://threejs.org) r128 (licença MIT, em `three-LICENSE.txt`).
